@@ -38,4 +38,5 @@ I'm passionate about connecting technology and business to develop software solu
 
 - GitHub: [@sara-aitahmad](https://github.com/sara-aitahmad)
 - LinkedIn: Coming soon
+- Email: saraaitahmad5@gmail.com
 
